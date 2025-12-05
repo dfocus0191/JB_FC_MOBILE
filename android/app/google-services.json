@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "168307576929",
+    "project_id": "hgp-mobile-4f856",
+    "storage_bucket": "hgp-mobile-4f856.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168307576929:android:3c7332832231ef06979a20",
+        "android_client_info": {
+          "package_name": "com.hgp.mobile.hgp_web_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-BZH93WVqSU8sNOfDEJeaGTRmSKhC3yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
